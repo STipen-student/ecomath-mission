@@ -117,7 +117,7 @@ export type SpriteKota =
   | 'pohon' | 'taman-kota' | 'rumah' | 'rumah-a' | 'rumah-b' | 'perumahan-padat'
   | 'hunian-rendah-karbon' | 'gedung' | 'bus-listrik' | 'bus-konvensional' | 'parkir'
   | 'sepeda' | 'trotoar' | 'surya' | 'turbin' | 'industri-hijau' | 'mesin-fosil'
-  | 'mesin-listrik' | 'kompos' | 'daur-ulang' | 'hijau-multifungsi';
+  | 'mesin-listrik' | 'kompos' | 'daur-ulang' | 'hijau-multifungsi' | 'bangku-taman';
 
 /** Definisi satu variabel keputusan beserta batas slider di game. */
 export interface TaskVariable {

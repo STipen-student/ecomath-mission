@@ -49,7 +49,7 @@ export const TUTORIAL_TASK: TaskDto = {
   dataTable: null,
   variables: {
     x: { key: 'x', label: 'Pot Bunga', unit: 'buah', max: 12, step: 1, visual: 'nature' },
-    y: { key: 'y', label: 'Bangku Taman', unit: 'buah', max: 12, step: 1, visual: 'housing' },
+    y: { key: 'y', label: 'Bangku Taman', unit: 'buah', max: 12, step: 1, visual: 'housing', sprite: 'bangku-taman' },
   },
   constraints: [
     {

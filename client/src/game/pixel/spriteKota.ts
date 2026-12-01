@@ -41,7 +41,8 @@ export type SpriteKota =
   | 'mesin-listrik'
   | 'kompos'
   | 'daur-ulang'
-  | 'hijau-multifungsi';
+  | 'hijau-multifungsi'
+  | 'bangku-taman';
 
 /** Sprite yang mengeluarkan asap bergerak. */
 export const SPRITE_BERASAP: ReadonlySet<SpriteKota> = new Set<SpriteKota>(['bus-konvensional', 'mesin-fosil']);
@@ -388,6 +389,33 @@ export function buatSpriteKota(scene: Phaser.Scene): void {
       kotak(c, 8 + i * 6, ALAS_Y - 9, 5, 1, '#16323f');
       kotak(c, 10 + i * 6, ALAS_Y - 5, 1, 2, '#ffffff');
     });
+  });
+  gambar('sk_bangku-taman', (c) => {
+    alas(c, '#6fc25a');
+    // Bangku kayu dengan sandaran dan kaki besi, dilihat agak dari depan.
+    const kayu = '#b07a3c';
+    const kayuGelap = '#7d5426';
+    const besi = '#3b4a55';
+    // Sandaran: dua bilah kayu
+    kotak(c, 8, ALAS_Y - 11, 16, 2, kayu);
+    kotak(c, 8, ALAS_Y - 8, 16, 2, kayu);
+    kotak(c, 8, ALAS_Y - 9, 16, 1, kayuGelap);
+    // Tiang sandaran
+    kotak(c, 9, ALAS_Y - 11, 1, 6, besi);
+    kotak(c, 22, ALAS_Y - 11, 1, 6, besi);
+    // Dudukan: tiga bilah kayu
+    kotak(c, 7, ALAS_Y - 5, 18, 1, kayu);
+    kotak(c, 7, ALAS_Y - 4, 18, 1, kayuGelap);
+    kotak(c, 7, ALAS_Y - 3, 18, 1, kayu);
+    // Kaki dan sandaran tangan besi
+    for (const x of [7, 24]) {
+      kotak(c, x, ALAS_Y - 2, 1, 3, besi);
+      kotak(c, x, ALAS_Y - 7, 1, 2, besi);
+    }
+    kotak(c, 7, ALAS_Y - 7, 3, 1, besi);
+    kotak(c, 22, ALAS_Y - 7, 3, 1, besi);
+    // Bayangan di rumput
+    kotak(c, 8, ALAS_Y + 1, 17, 1, '#4f9a3f');
   });
   gambar('sk_hijau-multifungsi', (c) => {
     alas(c, '#6fc25a');
