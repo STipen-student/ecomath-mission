@@ -82,8 +82,12 @@ export function panelMisi(progres: Progres, opsi: { toko: boolean } = { toko: tr
         ]
       : [];
 
+    // Pesan hasil (kartu baru, pembelian) tepat di bawah judul, bukan di dasar
+    // panel yang panjang, agar langsung terlihat.
+    const kotakPesan = pesan ? el('p', { class: 'note hadiah-pesan' }, pesan) : null;
     wadah.replaceChildren(
       el('h3', {}, `MISI & HADIAH · ${progres.koin} 🪙`),
+      ...(kotakPesan ? [kotakPesan] : []),
       el(
         'p',
         { class: 'hint' },
@@ -92,8 +96,8 @@ export function panelMisi(progres: Progres, opsi: { toko: boolean } = { toko: tr
       el('ul', { class: 'hadiah-daftar' }, ...daftar),
       kotakKejutan(progres, gambar),
       ...toko,
-      ...(pesan ? [el('p', { class: 'note' }, pesan)] : []),
     );
+    kotakPesan?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   };
 
   gambar();
