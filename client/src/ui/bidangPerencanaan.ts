@@ -152,6 +152,7 @@ export class BidangPerencanaan {
     // siswa yang mengerjakan lewat ponsel menerima bantuan representasi lebih
     // sedikit daripada siswa di laptop pada varian yang sama - kondisi tugas
     // tidak lagi setara antarperangkat. Siswa boleh menutupnya sendiri.
+    // Di HP bidang ini diperkecil lewat CSS, bukan dilipat.
     this.terbuka = true;
 
     this.tombol = el('button', { class: 'graph-toggle', ariaLabel: 'Buka atau tutup bidang perencanaan' });

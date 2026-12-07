@@ -3553,3 +3553,32 @@ button.gacha-kartu {
 .btn.btn-mudah { background: #fff4d6; border-color: #e0b84c; color: #6b4e00; }
 .btn.btn-mudah[hidden] { display: none; }
 .uji-hp [hidden] { display: none !important; }
+
+/* ===== Layar HP (lebar <= 600px): peta kota harus tetap terlihat ===== */
+@media (max-width: 600px) {
+  /* Panduan tutorial: ringkas di atas, hanya langkah yang sedang aktif. */
+  .coach {
+    top: 58px;
+    left: 8px;
+    right: 8px;
+    width: auto;
+    max-height: 34vh;
+    padding: 8px 10px;
+  }
+  .coach-note,
+  .coach-step:not(.is-active) {
+    display: none;
+  }
+  .coach-head { margin-bottom: 4px; }
+  .coach-instruction { font-size: 0.82rem; margin: 4px 0; }
+  /* Dok zona lebih rapat agar peta di atasnya kelihatan. */
+  .zone-dock { left: 6px; width: calc(100% - 12px); gap: 6px; }
+  .zone-dock .zone-card { padding: 6px 9px 8px; }
+  /* Bidang perencanaan tetap terbuka (setara antarperangkat), hanya diperkecil. */
+  .plate-graph .graph-svg { max-height: 96px; width: auto; margin: 0 auto; }
+  .plate-graph .graph-body p { font-size: 0.72rem; line-height: 1.3; margin: 2px 0 0; }
+  .zone-dock .zone-card .btn { padding: 5px 6px; min-height: 0; font-size: 0.55rem; }
+  .zone-dock .plate-score { padding: 6px 10px; }
+  .coach .btn { padding: 5px 8px; min-height: 0; font-size: 0.55rem; }
+  .coach-instruction { padding: 6px 8px !important; }
+}
