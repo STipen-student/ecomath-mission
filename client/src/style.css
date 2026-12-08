@@ -3582,3 +3582,42 @@ button.gacha-kartu {
   .coach .btn { padding: 5px 8px; min-height: 0; font-size: 0.55rem; }
   .coach-instruction { padding: 6px 8px !important; }
 }
+
+/* Tombol sembunyikan panduan tutorial */
+.coach-head { flex-wrap: wrap; }
+.coach-toggle {
+  margin-left: auto;
+  font-family: var(--font-pixel);
+  font-size: 0.55rem;
+  color: var(--ink);
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  border-radius: 4px;
+  padding: 3px 6px;
+  cursor: var(--kursor-tangan, pointer);
+}
+.coach.is-min .coach-note,
+.coach.is-min .coach-instruction,
+.coach.is-min .coach-warn,
+.coach.is-min > .btn,
+.coach.is-min .coach-step:not(.is-active) { display: none; }
+.coach.is-min .coach-steps { margin: 0; }
+
+/* HP: kartu x/y ringkas (berlaku di semua level). */
+@media (max-width: 600px) {
+  .zone-dock .zone-card { padding: 5px 8px 6px; }
+  .zone-dock .zone-card .zone-head { margin-bottom: 0; }
+  .zone-dock .zone-card .swatch { display: none; }
+  .zone-dock .zone-card .zone-value,
+  .zone-dock .zone-card strong { font-size: 0.95rem; }
+  .zone-dock .zone-card input[type=range] { margin: 2px 0; height: 18px; }
+  .zone-dock .zone-card .btn { padding: 3px 6px; font-size: 0.5rem; margin-top: 2px; }
+  .zone-dock .plate-score { padding: 4px 10px; }
+  .zone-dock .plate-score strong { font-size: 1rem; }
+  .graph-toggle { font-size: 0.6rem; padding: 4px 0; }
+}
+
+/* Bidang perencanaan selalu satu baris penuh di dok, terbuka maupun terlipat. */
+@media (max-width: 900px) {
+  .zone-dock .plate-graph { flex: 1 1 100%; }
+}

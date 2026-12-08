@@ -175,7 +175,7 @@ export class BidangPerencanaan {
 
   private aturTerbuka(): void {
     this.root.classList.toggle('is-collapsed', !this.terbuka);
-    this.tombol.textContent = `${this.terbuka ? '▾' : '▸'} Bidang perencanaan`;
+    this.tombol.textContent = `${this.terbuka ? '▾' : '▸'} Bidang perencanaan · ${this.terbuka ? 'sembunyikan' : 'tampilkan'}`;
     this.tombol.setAttribute('aria-expanded', String(this.terbuka));
   }
 

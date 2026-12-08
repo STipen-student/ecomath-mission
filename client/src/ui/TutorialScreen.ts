@@ -218,6 +218,9 @@ export class TutorialScreen {
     this.gambarPanduan();
   }
 
+  /** Panduan diperkecil siswa (hanya judul langkah aktif yang tampil). */
+  private panduanKecil = false;
+
   private gambarPanduan(pesan?: string): void {
     const berikutnya = this.langkah.find((l) => !l.selesai);
     const semua = this.jumlahSelesai === this.langkah.length;
@@ -238,12 +241,23 @@ export class TutorialScreen {
       );
     }
 
+    const tombolKecil = el(
+      'button',
+      { class: 'coach-toggle', ariaLabel: this.panduanKecil ? 'Tampilkan panduan' : 'Sembunyikan panduan' },
+      this.panduanKecil ? '▸ Tampilkan' : '▾ Sembunyikan',
+    );
+    tombolKecil.addEventListener('click', () => {
+      this.panduanKecil = !this.panduanKecil;
+      this.gambarPanduan(pesan);
+    });
+
     const isi: Node[] = [
       el(
         'div',
         { class: 'coach-head' },
         el('span', { class: 'coach-badge' }, 'LATIHAN'),
         el('strong', {}, `${this.jumlahSelesai}/${this.langkah.length}`),
+        tombolKecil,
       ),
       el(
         'p',
@@ -266,6 +280,7 @@ export class TutorialScreen {
       isi.push(lewati);
     }
 
+    this.panduan.classList.toggle('is-min', this.panduanKecil && !semua);
     this.panduan.replaceChildren(...isi);
   }
 }
