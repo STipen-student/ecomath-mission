@@ -381,24 +381,6 @@ export function makeShadow(scene: Phaser.Scene, key: string, inset = 3): void {
 }
 
 /* ------------------------------------------------------------------ */
-/* Penanda pilihan                                                     */
-/* ------------------------------------------------------------------ */
-
-/** Bingkai belah ketupat untuk menyorot ubin (dipakai saat kendala dilanggar). */
-export function makeTileOutline(scene: Phaser.Scene, key: string, color: string): void {
-  const ctx = createCanvas(scene, key, TILE_W, TILE_H);
-  if (!ctx) return;
-
-  for (let y = 0; y < TILE_H; y++) {
-    const { start, end } = rowSpan(y);
-    px(ctx, start, y, color);
-    px(ctx, end - 1, y, color);
-  }
-
-  refresh(scene, key);
-}
-
-/* ------------------------------------------------------------------ */
 /* Utilitas warna                                                      */
 /* ------------------------------------------------------------------ */
 

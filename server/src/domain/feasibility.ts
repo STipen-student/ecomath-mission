@@ -5,7 +5,7 @@
  * dan diaudit terpisah dari logika endpoint - lihat server/tests/feasibility.test.ts.
  */
 
-import type { Constraint, ConstraintPatch, FeasibilityResult, Point, VariableDomain } from './types.js';
+import type { Constraint, ConstraintPatch, FeasibilityResult, Point } from './types.js';
 
 /**
  * Toleransi pembulatan floating point.
@@ -81,20 +81,6 @@ export function applyPatches(constraints: Constraint[], patches: ConstraintPatch
       label: patch.newLabel ?? k.label,
     };
   });
-}
-
-/**
- * Pembulatan titik ke domain task.
- * Task bersatuan unit diskret (bus, mesin, panel surya) memakai domain integer;
- * task bersatuan luas/panjang (hektar, meter) memakai domain kontinu dengan
- * pembulatan ke step slider agar sebanding dengan resolusi masukan siswa.
- */
-export function snapToDomain(p: Point, domain: VariableDomain, stepX: number, stepY: number): Point {
-  if (domain === 'integer') {
-    return { x: Math.round(p.x), y: Math.round(p.y) };
-  }
-  const snap = (v: number, step: number) => Math.round(v / step) * step;
-  return { x: snap(p.x, stepX), y: snap(p.y, stepY) };
 }
 
 /**

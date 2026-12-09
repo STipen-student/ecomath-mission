@@ -97,12 +97,6 @@ export function cornerPoints(constraints: Constraint[]): Point[] {
   }));
 }
 
-/** Nilai fungsi tujuan pada satu titik. */
-export function evaluateObjective(task: TaskDefinition, p: Point): number | null {
-  if (task.objective.type === 'none') return null;
-  return task.objective.cx * p.x + task.objective.cy * p.y;
-}
-
 /**
  * Cari titik optimum sebuah task.
  *

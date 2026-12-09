@@ -8,7 +8,7 @@
  * dari instrumen 1.1.0 (kode kelas DRAF2-). Lihat docs/DRAF_INSTRUMEN_2_THEOTOWN.md.
  */
 
-import { BANGUNAN, bisaMembangun, danaSehari, hitungKeadaan, type Bangunan } from './ekonomi.js';
+import { BANGUNAN, danaSehari, hitungKeadaan, type Bangunan } from './ekonomi.js';
 import { mountCity, type CityHandle } from '../game/mountCity.js';
 import { GRID, plotTiles } from '../game/iso/isoGrid.js';
 import type { Progres } from '../game/progres.js';

@@ -188,18 +188,6 @@ export class CityScene extends Phaser.Scene {
   /* Lapisan dasar - digambar sekali                                    */
   /* ---------------------------------------------------------------- */
 
-  /**
-   * Sisi ubin air yang menghadap daratan.
-   * Pada kisi isometrik, bertambahnya kolom mengarah ke kanan-bawah layar dan
-   * bertambahnya baris ke kiri-bawah.
-   */
-  private sisiPantai(col: number, row: number): 'ul' | 'ur' | 'dl' | 'dr' {
-    if (col === 0) return 'dr';
-    if (col === GRID - 1) return 'ul';
-    if (row === 0) return 'dl';
-    return 'ur';
-  }
-
   private gambarDasar(): void {
     // Titik jangkar diletakkan di tengah permukaan, bukan tengah tekstur,
     // supaya skirt tanah menjulur ke bawah dan bukan menggeser ubin ke atas.
@@ -956,14 +944,6 @@ const SPRITE_KOTA: Record<string, string> = {
   pabrik: 'bgn_neutral_3',
   taman: 'pohon_besar',
   surya: 'bgn_clean_0',
-};
-
-/** Warna zona per identitas visual, agar antarmuka HTML konsisten dengan peta. */
-export const WARNA_VISUAL: Record<VariableVisual, string> = {
-  nature: PALET_VISUAL.nature.top,
-  clean: PALET_VISUAL.clean.top,
-  housing: PALET_VISUAL.housing.top,
-  neutral: PALET_VISUAL.neutral.top,
 };
 
 export { TILE_W, TILE_H };

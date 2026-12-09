@@ -89,8 +89,6 @@ export function plotTiles(): PlotTile[] {
   return daftar;
 }
 
-export const TOTAL_PLOTS = plotTiles().length;
-
 /** Titik pusat pembangunan sebuah zona pada kisi. */
 export interface ZoneCenter {
   col: number;
