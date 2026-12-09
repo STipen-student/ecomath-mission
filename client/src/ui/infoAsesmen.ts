@@ -11,7 +11,7 @@ const TUJUAN = [
   'Menentukan arti variabel x dan y beserta satuannya dari masalah tata kota.',
   'Menyusun sistem pertidaksamaan linear dua variabel dari cerita dan tabel data.',
   'Menggambar grafik pertidaksamaan dan menentukan daerah himpunan penyelesaiannya.',
-  'Menentukan nilai optimum fungsi tujuan dengan membandingkan titik pojok (Level 3 dan 4).',
+  'Menentukan himpunan penyelesaian sistem pertidaksamaan dan memeriksa ulang rencana saat aturan berubah (Level 3 dan 4).',
   'Memeriksa dan merevisi penyelesaian saat aturan kota berubah, lalu mengaitkannya dengan SDG 11 (kota berkelanjutan) dan SDG 13 (penanganan perubahan iklim).',
 ];
 

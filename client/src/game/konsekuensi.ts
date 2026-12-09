@@ -9,7 +9,7 @@
 /** Konsekuensi kota untuk tiap kendala eksplisit, dicocokkan dari id kendala. */
 const KONSEKUENSI: Record<string, string> = {
   k_anggaran: 'Derek berhenti di tengah jalan. Bangunan setengah jadi dan dana habis.',
-  k_dana: 'Investasi tertahan. Proyek pembangkit ditunda sampai dana cukup.',
+  k_dana: 'Dana tidak cukup. Proyek ditunda sampai dananya tersedia.',
   k_investasi: 'Investasi melebihi plafon. Kontrak pembangunan dibatalkan.',
   k_operasional: 'Biaya operasional membengkak. Layanan kota dikurangi.',
   k_lahan: 'Bangunan meluber ke area pantai dan melanggar garis sempadan.',
@@ -25,6 +25,13 @@ const KONSEKUENSI: Record<string, string> = {
   k_emisi: 'Emisi melampaui batas. Kabut asap menutup kawasan.',
   k_listrik: 'Bauran energi tidak bersih. Target komitmen iklim tidak tercapai.',
   k_sepeda: 'Jalur sepeda lebih sempit dari lahan parkir. Pesepeda dipindah ke trotoar.',
+  // Soal SPtLDV instrumen 2.0.0 (Level 3-4)
+  k_pedagang: 'Pasar terlalu sempit. Sebagian pedagang lama tidak kebagian tempat.',
+  k_hijau: 'Ruang hijau lebih kecil dari pasar. Alun-alun menjadi panas dan gersang.',
+  k_angkut: 'Armada tidak cukup. Sampah menumpuk di tempat pembuangan sementara.',
+  k_daya: 'Daya listrik surya kurang. Sekolah masih sering padam.',
+  k_keamanan: 'Lampu jalan terlalu sedikit. Gang kampung masih gelap di malam hari.',
+  k_trayek: 'Armada kurang. Beberapa trayek angkot tidak terlayani.',
 };
 
 /** Konsekuensi umum untuk kendala tersirat, tanpa menyebut jenisnya. */

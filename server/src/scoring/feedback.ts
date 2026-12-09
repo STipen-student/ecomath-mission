@@ -147,15 +147,19 @@ function k2(task: TaskDefinition, r: ClaimResult, o: Observables): Omit<StudentF
       };
     }
     return {
-      summary: 'Kendala lengkap dan tujuan dipilih di awal, tetapi kamu langsung submit tanpa menguji titik pojok.',
+      summary: punyaTujuan
+        ? 'Kendala lengkap dan tujuan dipilih di awal, tetapi kamu langsung submit tanpa menguji titik pojok.'
+        : 'Kendala lengkap dan tujuan dipilih di awal, tetapi kamu langsung mengajukan tanpa menguji titik di Ruang simulasi.',
       suggestion: punyaTujuan
         ? 'Buka panel "Titik pojok" dan hitung nilai Z pada beberapa kandidat dulu - solusi terbaik selalu berada di salah satu titik pojok.'
-        : 'Buka panel "Titik pojok" untuk memeriksa batas daerah penyelesaian sebelum menentukan jawaban akhirmu.',
+        : 'Buka Ruang simulasi, gambar himpunan penyelesaiannya, lalu uji beberapa titik sebelum menentukan rencana akhirmu.',
     };
   }
 
   return {
-    summary: `Kamu merencanakan sebelum bertindak dan menguji ${angka(r.evidence.cornerPointsChecked)} titik pojok sebelum submit pertama.`,
+    summary: punyaTujuan
+      ? `Kamu merencanakan sebelum bertindak dan menguji ${angka(r.evidence.cornerPointsChecked)} titik pojok sebelum submit pertama.`
+      : `Kamu merencanakan sebelum bertindak dan menguji ${angka(r.evidence.cornerPointsChecked)} titik sebelum mengajukan rencana pertama.`,
     suggestion: 'Cara kerja seperti ini yang membuat soal level berikutnya terasa jauh lebih mudah.',
   };
 }

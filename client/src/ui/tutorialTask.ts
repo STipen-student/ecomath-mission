@@ -65,18 +65,12 @@ export const TUTORIAL_TASK: TaskDto = {
     { id: 'lat_nx', label: 'Jumlah tidak negatif (x)', a: 1, b: 0, op: '>=', c: 0, kind: 'nonnegativity', display: 'x ≥ 0' },
     { id: 'lat_ny', label: 'Jumlah tidak negatif (y)', a: 0, b: 1, op: '>=', c: 0, kind: 'nonnegativity', display: 'y ≥ 0' },
   ],
-  objective: {
-    type: 'max',
-    cx: 2,
-    cy: 1,
-    label: 'Skor keasrian taman',
-    unit: 'poin',
-    display: 'Maksimumkan Z = 2x + 1y',
-  },
+  // Sama seperti soal sungguhan (SPtLDV): tanpa fungsi tujuan.
+  objective: { type: 'none', cx: 0, cy: 0, label: 'Tidak ada fungsi tujuan', unit: '', display: '-' },
   domain: 'integer',
   representation: 'narrative',
   goalOptions: [
-    { id: 'lat_g1', text: 'Memaksimumkan skor keasrian taman' },
+    { id: 'lat_g1', text: 'Menentukan semua pasangan pot bunga dan bangku taman yang muat di taman' },
     { id: 'lat_g2', text: 'Menghabiskan seluruh ruang taman' },
   ],
   variableOptions: [

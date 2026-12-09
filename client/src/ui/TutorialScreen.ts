@@ -71,7 +71,7 @@ const LANGKAH: Array<Omit<Langkah, 'selesai'>> = [
   {
     id: 'tujuan',
     judul: 'Buka panel MANDAT',
-    instruksi: 'Tekan MANDAT, lalu pilih "Memaksimumkan skor keasrian taman".',
+    instruksi: 'Tekan MANDAT, lalu pilih "Menentukan semua pasangan pot bunga dan bangku taman yang muat di taman".',
   },
   {
     id: 'kendala',
@@ -82,7 +82,8 @@ const LANGKAH: Array<Omit<Langkah, 'selesai'>> = [
   {
     id: 'pojok',
     judul: 'Buka panel RUANG SIMULASI',
-    instruksi: 'Tekan RUANG SIMULASI, lalu tekan HITUNG pada salah satu titik untuk melihat nilai Z-nya.',
+    instruksi:
+      'Tekan RUANG SIMULASI. Gambar garis x + y = 10: ketik titik (10, 0) dan (0, 10), tekan GAMBAR GARIS. Lalu ketik titik uji (0, 0) dan tekan ARSIR SISI INI. Terakhir isi x dan y di bawah grafik dan tekan UJI.',
   },
   {
     id: 'kirim',

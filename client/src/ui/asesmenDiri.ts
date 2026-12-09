@@ -55,8 +55,8 @@ export function kriteria(klaim: Klaim, task: Pick<TaskDto, 'objective' | 'hasDis
       return [
         'Aku langsung menggeser slider tanpa memilih tujuan lebih dulu.',
         'Aku memilih tujuan, tetapi pertidaksamaan yang kutulis belum lengkap.',
-        'Tujuan dan semua pertidaksamaan lengkap, tetapi aku tidak mengecek titik pojok sebelum mengirim.',
-        'Aku memilih tujuan di awal, menulis semua pertidaksamaan, dan mengecek titik pojok sebelum mengirim.',
+        'Tujuan dan semua pertidaksamaan lengkap, tetapi aku tidak menguji titik di Ruang simulasi sebelum mengajukan.',
+        'Aku memilih tujuan di awal, menulis semua pertidaksamaan, dan menguji titik di Ruang simulasi sebelum mengajukan.',
       ];
     case 'K3':
       return task.objective.type === 'none'
@@ -102,10 +102,10 @@ export const STRATEGI: Record<Klaim, Array<{ id: string; text: string }>> = {
   K2: [
     { id: 'k2-tujuan', text: 'Memilih tujuan sebelum menggeser slider' },
     { id: 'k2-lengkap', text: 'Menghitung dulu berapa kendala yang diminta soal, lalu menulis semuanya' },
-    { id: 'k2-pojok', text: 'Mengecek titik pojok sebelum menekan Kirim' },
+    { id: 'k2-uji-titik', text: 'Menguji beberapa titik di Ruang simulasi sebelum menekan Ajukan' },
   ],
   K3: [
-    { id: 'k3-banding-z', text: 'Membandingkan nilai Z di setiap titik pojok sebelum memilih' },
+    { id: 'k3-periksa-hp', text: 'Memeriksa rencanaku terhadap setiap pertidaksamaan sebelum mengajukan' },
     { id: 'k3-meter', text: 'Memastikan semua meter kendala hijau sebelum mengirim' },
     { id: 'k3-hitung', text: 'Menghitung satu titik secara manual sebelum menggeser slider' },
   ],

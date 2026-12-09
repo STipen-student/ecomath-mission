@@ -30,7 +30,7 @@ export function prolog(nama: string): Adegan {
     paragraf: [
       `${WILAYAH} sedang tumbuh cepat. Kota-kotanya butuh rumah, jalan, dan ruang hijau, tetapi lahan dan anggaran terbatas, dan iklim makin tidak menentu.`,
       `Dewan Wilayah menunjukmu, ${nama}, sebagai perencana kota muda. Tugasmu: menata empat kota agar tetap layak huni dan ramah lingkungan.`,
-      `${MENTOR}, Kepala Badan Perencanaan, akan mendampingimu. "Setiap keputusan kota punya batas," katanya. "Tugas kita bukan melanggar batas itu, tapi menemukan pilihan terbaik di dalamnya."`,
+      `${MENTOR}, Kepala Badan Perencanaan, akan mendampingimu. "Setiap keputusan kota punya batas," katanya. "Tugas kita bukan melanggar batas itu, tapi menemukan pilihan yang memenuhi semuanya."`,
     ],
     tombol: '▶  TERIMA TUGAS',
   };
