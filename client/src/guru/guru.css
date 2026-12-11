@@ -9,10 +9,21 @@
 
 @import '../style.css';
 
-html,
+html {
+  height: auto;
+  overflow-y: auto;
+}
+
+/*
+ * Body TIDAK boleh menjadi wadah gulir sendiri. Bila html dan body sama-sama
+ * overflow: auto (ditambah overscroll-behavior: none dari style.css), di HP
+ * gulungan jari tertahan di body yang setinggi isinya sehingga halaman tidak
+ * bisa digulir. Biarkan viewport satu-satunya yang menggulir.
+ */
 body {
   height: auto;
-  overflow: auto;
+  overflow: visible;
+  overscroll-behavior: auto;
 }
 
 body {
